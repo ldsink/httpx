@@ -14,7 +14,7 @@ wheel
 
 # Tests & Linting
 autoflake
-black==20.8b1
+black==26.10.1
 coverage==5.3
 cryptography
 flake8
